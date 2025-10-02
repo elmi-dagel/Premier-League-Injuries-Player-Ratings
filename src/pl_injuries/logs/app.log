@@ -1,0 +1,48 @@
+2025-09-28 21:46:30,210 | INFO | Injury pipeline started.
+2025-09-28 21:46:30,558 | INFO | Refreshing weekly summary…
+2025-09-28 21:46:30,570 | ERROR | Pipeline failed: fetch_players_and_teams not available.
+Traceback (most recent call last):
+  File "C:\Users\Mahad\pl_injuries\src\pl_injuries\injuries_etl.py", line 41, in main
+    refresh_position_risk_latest()
+  File "C:\Users\Mahad\pl_injuries\src\pl_injuries\metrics.py", line 78, in refresh_position_risk_latest
+    raise RuntimeError("fetch_players_and_teams not available.")
+RuntimeError: fetch_players_and_teams not available.
+2025-09-28 22:03:43,034 | INFO | Injury pipeline started.
+2025-09-28 22:03:43,377 | INFO | Refreshing weekly summary…
+2025-09-28 22:03:43,391 | ERROR | Pipeline failed: table position_risk_weekly has no column named injured_count
+Traceback (most recent call last):
+  File "C:\Users\Mahad\pl_injuries\src\pl_injuries\injuries_etl.py", line 41, in main
+    refresh_position_risk_latest()
+  File "C:\Users\Mahad\pl_injuries\src\pl_injuries\metrics.py", line 96, in refresh_position_risk_latest
+    c.executemany("""
+sqlite3.OperationalError: table position_risk_weekly has no column named injured_count
+2025-09-28 22:05:46,333 | INFO | Injury pipeline started.
+2025-09-28 22:05:46,686 | INFO | Refreshing weekly summary…
+2025-09-28 22:05:46,701 | ERROR | Pipeline failed: table problem_delta_weekly has no column named compare_year
+Traceback (most recent call last):
+  File "C:\Users\Mahad\pl_injuries\src\pl_injuries\injuries_etl.py", line 42, in main
+    refresh_problem_delta_latest()
+  File "C:\Users\Mahad\pl_injuries\src\pl_injuries\metrics.py", line 145, in refresh_problem_delta_latest
+    c.executemany("""
+sqlite3.OperationalError: table problem_delta_weekly has no column named compare_year
+2025-09-28 22:11:43,269 | INFO | Injury pipeline started.
+2025-09-28 22:11:43,624 | INFO | Refreshing weekly summary…
+2025-09-28 22:11:43,643 | INFO | Injury pipeline finished. Upserted 225 rows.
+2025-09-28 22:18:23,457 | INFO | Injury pipeline started.
+2025-09-28 22:18:24,301 | INFO | Refreshing weekly summary…
+2025-09-28 22:18:24,321 | INFO | Injury pipeline finished. Upserted 225 rows.
+2025-09-28 23:40:16,481 | INFO | Injury pipeline started.
+2025-09-28 23:40:16,826 | INFO | Refreshing weekly summary…
+2025-09-28 23:40:16,844 | INFO | Injury pipeline finished. Upserted 225 rows.
+2025-09-28 23:50:00,307 | INFO | Injury pipeline started.
+2025-09-28 23:50:00,702 | INFO | Refreshing weekly summary…
+2025-09-28 23:50:00,734 | INFO | Injury pipeline finished. Upserted 225 rows.
+2025-09-29 00:07:01,715 | INFO | Injury pipeline started.
+2025-09-29 00:07:02,120 | INFO | Refreshing weekly summary…
+2025-09-29 00:07:02,147 | INFO | Injury pipeline finished. Upserted 225 rows.
+2025-10-01 12:02:21,114 | INFO | Injury pipeline started.
+2025-10-01 12:02:22,074 | INFO | Refreshing weekly summary…
+2025-10-01 12:02:22,104 | INFO | Injury pipeline finished. Upserted 229 rows.
+2025-10-01 12:14:30,761 | INFO | Injury pipeline started.
+2025-10-01 12:14:31,667 | INFO | Refreshing weekly summary…
+2025-10-01 12:14:31,699 | INFO | Injury pipeline finished. Upserted 229 rows.
